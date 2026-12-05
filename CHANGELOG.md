@@ -1,6 +1,22 @@
 Change log
 -----------
 
+# v9.3.3
+## (2026-12-05)
+
+
+<details>
+<summary> Update layers/meta-balena to 01c6d915780f5c0ced447a3b24ded5a60a436329 [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.3.3
+> ### (2026-12-05)
+> 
+> * initrdscripts: remove clk_ and pd_ignore_unused params before kexec [Michal Toman]
+> * hup-hooks: reset bootcount after updating the balena bootloader [Michal Toman]
+> 
+
+</details>
+
 # v9.3.2
 ## (2026-12-04)
 
