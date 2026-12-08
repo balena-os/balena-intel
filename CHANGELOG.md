@@ -1,6 +1,21 @@
 Change log
 -----------
 
+# v9.3.4
+## (2026-12-08)
+
+
+<details>
+<summary> Update layers/meta-balena to 3ef3482bfab3f548da811357da2120ec2133f05e [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.3.4
+> ### (2026-12-08)
+> 
+> * os-helpers: safe-reboot: read every override lock form [Alex Gonzalez]
+> 
+
+</details>
+
 # v9.3.3+rev1
 ## (2026-12-08)
 
