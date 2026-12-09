@@ -1,6 +1,21 @@
 Change log
 -----------
 
+# v9.3.4+rev1
+## (2026-12-09)
+
+
+<details>
+<summary> Update balena-yocto-scripts to bb941fbbf81d3a4dd1837ff211e7bfcb6e737741 [balena-renovate[bot]] </summary>
+
+> ## balena-yocto-scripts-1.44.11
+> ### (2026-12-07)
+> 
+> * Update js-yaml to v5 [balena-renovate[bot]]
+> 
+
+</details>
+
 # v9.3.4
 ## (2026-12-08)
 
