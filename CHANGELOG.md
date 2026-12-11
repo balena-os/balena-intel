@@ -1,6 +1,42 @@
 Change log
 -----------
 
+# v9.3.5
+## (2026-12-11)
+
+
+<details>
+<summary> Update layers/meta-balena to a5a9a808f885d90bde899d78209277657fb404aa [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.3.5
+> ### (2026-12-10)
+> 
+> 
+> <details>
+> <summary> Update balena-supervisor to v20.1.2 [balena-renovate[bot]] </summary>
+> 
+>> ### balena-supervisor-20.1.2
+>> #### (2026-12-10)
+>> 
+>> * Apply request scope to volumes removed by cleanup-volumes [Felipe Lalanne]
+>> 
+>> ### balena-supervisor-20.1.1
+>> #### (2026-12-09)
+>> 
+>> * Remove rslave propagation from ca-certificates feature mounts [Felipe Lalanne]
+>> 
+>> ### balena-supervisor-20.1.0
+>> #### (2026-12-04)
+>> 
+>> * Add io.balena.features.ca-certificates feature label [Felipe Lalanne]
+>> 
+> 
+> </details>
+> 
+> 
+
+</details>
+
 # v9.3.4+rev1
 ## (2026-12-09)
 
