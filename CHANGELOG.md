@@ -1,6 +1,21 @@
 Change log
 -----------
 
+# v9.4.0
+## (2026-12-14)
+
+
+<details>
+<summary> Update layers/meta-balena to 79c9e8337f8b914cf89f6bdded29ad1a1f72278f [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.4.0
+> ### (2026-12-14)
+> 
+> * balena-audit-extension: add audit OS block [rahul-thakoor]
+> 
+
+</details>
+
 # v9.3.5+rev1
 ## (2026-12-12)
 
