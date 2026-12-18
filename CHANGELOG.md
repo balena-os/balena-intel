@@ -1,6 +1,31 @@
 Change log
 -----------
 
+# v9.4.4
+## (2026-12-18)
+
+
+<details>
+<summary> Update layers/meta-balena to ab773028e8295a83e01e4bf2dec776f9f5b44632 [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.4.4
+> ### (2026-12-18)
+> 
+> * conf/distro: Add udev-extraconf to BAD_RECOMMENDATIONS [Alexandru Costache]
+> 
+> ## meta-balena-9.4.3
+> ### (2026-12-16)
+> 
+> * Update balena-engine to mlkem768 version [Harald Fischer]
+> 
+> ## meta-balena-9.4.2
+> ### (2026-12-16)
+> 
+> * test/os: Adapt Beaglebone overlay test to new way of loading dtb overlays [Florin Sarbu]
+> 
+
+</details>
+
 # v9.4.1+rev1
 ## (2026-12-16)
 

@@ -1,4 +1,73 @@
 - commits:
+    - subject: Update layers/meta-balena to ab773028e8295a83e01e4bf2dec776f9f5b44632
+      hash: a3572d8a26e4ca67f3017e7c5260f1477483e7a0
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to ab773028e8295a83e01e4bf2dec776f9f5b44632
+        changelog-entry: Update layers/meta-balena to ab773028e8295a83e01e4bf2dec776f9f5b44632
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "conf/distro: Add udev-extraconf to BAD_RECOMMENDATIONS"
+              hash: 424f81daa749ffa9e4994a5f6720bff0ba973da0
+              body: |
+                ... because it installs udev rules for automounting
+                and net interfaces bring-up, which balenaOS does not
+                need or use - media is not automounted and network
+                interfaces are managed by NetworkManager.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alexandru Costache <alexandru@balena.io>
+                signed-off-by: Alexandru Costache <alexandru@balena.io>
+              author: Alexandru Costache
+              nested: []
+          version: meta-balena-9.4.4
+          title: ""
+          date: 2026-12-18T10:01:47.967Z
+        - commits:
+            - subject: Update balena-engine to mlkem768 version
+              hash: 0c6d3cbf4706fa7e4d7286d645175d9ba88bd646
+              body: ""
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Harald Fischer <harald@balena.io>
+                signed-off-by: Harald Fischer <harald@balena.io>
+              author: Harald Fischer
+              nested: []
+          version: meta-balena-9.4.3
+          title: ""
+          date: 2026-12-16T20:04:01.504Z
+        - commits:
+            - subject: "test/os: Adapt Beaglebone overlay test to new way of loading dtb
+                overlays"
+              hash: 9404505c72f5f9ff9c0023fd24f2180fd93b4813
+              body: >
+                Moving to Yocto Wrynose we update u-boot to version 2025 and by
+                doing so we drop
+
+                the u-boot cape manager patches which are unmaintained and
+                instead we rely on using
+
+                "fdt apply" over space separated dtbo entries added to an
+                "overlay_files" variable
+
+                declared in the /mnt/boot/extra_uEnv.txt file.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Florin Sarbu <florin@balena.io>
+                signed-off-by: Florin Sarbu <florin@balena.io>
+              author: Florin Sarbu
+              nested: []
+          version: meta-balena-9.4.2
+          title: ""
+          date: 2026-12-16T07:18:47.908Z
+  version: 9.4.4
+  title: ""
+  date: 2026-12-18T14:46:11.139Z
+- commits:
     - subject: Update contracts to ea82246373e4e759b2e04f2d0507205f22a6e999
       hash: 96b1b4aabbbcc378c0e48c669ad63202e11617de
       body: Update contracts
