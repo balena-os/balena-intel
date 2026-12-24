@@ -1,6 +1,21 @@
 Change log
 -----------
 
+# v9.4.4+rev3
+## (2026-12-24)
+
+
+<details>
+<summary> Update balena-yocto-scripts to 7f2bff806127d9c41fe4ffe81426c11f64b38897 [balena-renovate[bot]] </summary>
+
+> ## balena-yocto-scripts-1.45.2
+> ### (2026-12-24)
+> 
+> * Update BALENA_CLI_VERSION to v26.1.1 [Kyle Harding]
+> 
+
+</details>
+
 # v9.4.4+rev2
 ## (2026-12-19)
 
