@@ -1,4 +1,29 @@
 - commits:
+    - subject: Update balena-yocto-scripts to 2cc58c53756631b59ebd01df7f5f879e6bc1da4d
+      hash: feb1196f3f5c08a80ff3905c935fa40f98d8de00
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to 2cc58c53756631b59ebd01df7f5f879e6bc1da4d
+        changelog-entry: Update balena-yocto-scripts to 2cc58c53756631b59ebd01df7f5f879e6bc1da4d
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update aws/aws-cli to v2.44.9
+              hash: 9c52677ffe21b2f1459efd47f9799ca99b23db62
+              body: |
+                Update aws/aws-cli from 2.41.2 to 2.44.9
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.45.3
+          title: ""
+          date: 2026-12-28T22:06:59.740Z
+  version: 9.4.4+rev4
+  title: ""
+  date: 2026-12-29T01:49:19.854Z
+- commits:
     - subject: Update balena-yocto-scripts to 7f2bff806127d9c41fe4ffe81426c11f64b38897
       hash: ddbaa46cd517a8dff10e616bf5636fd1f194611c
       body: Update balena-yocto-scripts

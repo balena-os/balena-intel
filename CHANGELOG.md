@@ -1,6 +1,21 @@
 Change log
 -----------
 
+# v9.4.4+rev4
+## (2026-12-29)
+
+
+<details>
+<summary> Update balena-yocto-scripts to 2cc58c53756631b59ebd01df7f5f879e6bc1da4d [balena-renovate[bot]] </summary>
+
+> ## balena-yocto-scripts-1.45.3
+> ### (2026-12-28)
+> 
+> * Update aws/aws-cli to v2.44.9 [balena-renovate[bot]]
+> 
+
+</details>
+
 # v9.4.4+rev3
 ## (2026-12-24)
 
