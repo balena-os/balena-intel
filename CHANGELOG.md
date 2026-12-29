@@ -1,6 +1,21 @@
 Change log
 -----------
 
+# v9.4.7+rev1
+## (2026-12-29)
+
+
+<details>
+<summary> Update balena-yocto-scripts to 0d6da848b46e1b399fc46fc5e0abfa4a50140166 [balena-renovate[bot]] </summary>
+
+> ## balena-yocto-scripts-1.45.4
+> ### (2026-12-29)
+> 
+> * Update Lock file maintenance [balena-renovate[bot]]
+> 
+
+</details>
+
 # v9.4.7
 ## (2026-12-29)
 

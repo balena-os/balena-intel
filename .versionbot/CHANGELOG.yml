@@ -1,4 +1,29 @@
 - commits:
+    - subject: Update balena-yocto-scripts to 0d6da848b46e1b399fc46fc5e0abfa4a50140166
+      hash: 37051cb741b2e50f51a66689390757a5b999e1dc
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to 0d6da848b46e1b399fc46fc5e0abfa4a50140166
+        changelog-entry: Update balena-yocto-scripts to 0d6da848b46e1b399fc46fc5e0abfa4a50140166
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update Lock file maintenance
+              hash: f1db78d8b77a734aac6756f16f4ca6b20d52293b
+              body: |
+                Update 
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.45.4
+          title: ""
+          date: 2026-12-29T03:01:46.366Z
+  version: 9.4.7+rev1
+  title: ""
+  date: 2026-12-29T10:08:17.647Z
+- commits:
     - subject: Update layers/meta-balena to 8b6f50142517978783d1da21b62c3e8571e9179d
       hash: d6c43ae72a1b371df94b1cdba2c978c50b94a412
       body: Update layers/meta-balena
