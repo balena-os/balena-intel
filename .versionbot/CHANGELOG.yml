@@ -1,4 +1,51 @@
 - commits:
+    - subject: Update layers/meta-balena to 9370f98a2c5d860fa59f7cefe36264ebe1392c7a
+      hash: db6b24412961822890b69df0632699c23e115872
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to 9370f98a2c5d860fa59f7cefe36264ebe1392c7a
+        changelog-entry: Update layers/meta-balena to 9370f98a2c5d860fa59f7cefe36264ebe1392c7a
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "tests/disk-watchdog: Disable test on device which does not include
+                this component"
+              hash: 1b9a141abaa10c40f33447e1a5dfd380b967be30
+              body: ""
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alexandru Costache <alexandru@balena.io>
+                signed-off-by: Alexandru Costache <alexandru@balena.io>
+              author: Alexandru
+              nested: []
+          version: meta-balena-9.4.9
+          title: ""
+          date: 2026-12-30T10:30:25.219Z
+        - commits:
+            - subject: fix verification of KERNEL_CERT during flashing
+              hash: 75a528192f21f011a8937e78ce592bcaa6d7c2fc
+              body: >
+                An empty KERNEL_CERT (no match in the kernel keyring) would
+                produce
+
+                echo "" | wc -l = 1, so a empty KERNEL_CERT would have let the
+
+                flashing of a non balenaOS happen.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+                signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+              author: Yann CARDAILLAC
+              nested: []
+          version: meta-balena-9.4.8
+          title: ""
+          date: 2026-12-29T14:03:19.804Z
+  version: 9.4.9
+  title: ""
+  date: 2026-12-30T15:45:40.575Z
+- commits:
     - subject: Update balena-yocto-scripts to 0d6da848b46e1b399fc46fc5e0abfa4a50140166
       hash: 37051cb741b2e50f51a66689390757a5b999e1dc
       body: Update balena-yocto-scripts

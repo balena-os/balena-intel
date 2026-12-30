@@ -1,6 +1,26 @@
 Change log
 -----------
 
+# v9.4.9
+## (2026-12-30)
+
+
+<details>
+<summary> Update layers/meta-balena to 9370f98a2c5d860fa59f7cefe36264ebe1392c7a [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.4.9
+> ### (Invalid date)
+> 
+> * tests/disk-watchdog: Disable test on device which does not include this component [Alexandru]
+> 
+> ## meta-balena-9.4.8
+> ### (2026-12-29)
+> 
+> * fix verification of KERNEL_CERT during flashing [Yann CARDAILLAC]
+> 
+
+</details>
+
 # v9.4.7+rev1
 ## (2026-12-29)
 
