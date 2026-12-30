@@ -1,4 +1,29 @@
 - commits:
+    - subject: Update layers/meta-balena to 26fca74fae34d273f7132daa204f4a1af21118ee
+      hash: 0661d2cec630c206c400758be42b7b17591cff92
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to 26fca74fae34d273f7132daa204f4a1af21118ee
+        changelog-entry: Update layers/meta-balena to 26fca74fae34d273f7132daa204f4a1af21118ee
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update docker Docker tag to v19.03.15
+              hash: b99de143bc74981667877919bb4c45325a3196f5
+              body: |
+                Update docker from 19.03.10 to 19.03.15
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: meta-balena-9.4.10
+          title: ""
+          date: 2026-12-30T19:11:25.261Z
+  version: 9.4.10
+  title: ""
+  date: 2026-12-30T22:45:25.432Z
+- commits:
     - subject: Update layers/meta-balena to 9370f98a2c5d860fa59f7cefe36264ebe1392c7a
       hash: db6b24412961822890b69df0632699c23e115872
       body: Update layers/meta-balena

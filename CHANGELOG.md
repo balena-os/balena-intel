@@ -1,6 +1,21 @@
 Change log
 -----------
 
+# v9.4.10
+## (2026-12-30)
+
+
+<details>
+<summary> Update layers/meta-balena to 26fca74fae34d273f7132daa204f4a1af21118ee [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.4.10
+> ### (Invalid date)
+> 
+> * Update docker Docker tag to v19.03.15 [balena-renovate[bot]]
+> 
+
+</details>
+
 # v9.4.9
 ## (2026-12-30)
 
